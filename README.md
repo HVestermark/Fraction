@@ -1,4 +1,4 @@
-# fractionbase.js: Exact Fraction Arithmetic for JavaScript
+# Fraction: Exact Fraction Arithmetic for JavaScript
 
 `fractionbase.js` does exact arithmetic with fractions (rational numbers). A fraction has an integer numerator *n* and denominator *d*, written `(n:d)`. Results are never rounded: the numerator and denominator are JavaScript Numbers while they fit in a safe integer, and BigInts when they don't.
 
